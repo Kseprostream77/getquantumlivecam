@@ -12,7 +12,7 @@
     body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 28px 18px; background: radial-gradient(ellipse at 50% 0%, #18234a 0, #0b1021 40%, #080b16 76%); }
     main { width: min(100%, 760px); }
     header { text-align: center; margin-bottom: 30px; }
-    .mark { display: inline-grid; place-items: center; width: 72px; height: 72px; border-radius: 20px; background: linear-gradient(145deg, #182e78, #101323); border: 1px solid #465ec4; box-shadow: 0 0 36px #365aff42; color: #75d8ff; font-size: 30px; font-weight: 800; }
+    .brand-logo { display: block; width: min(100%, 180px); aspect-ratio: 1; object-fit: cover; margin: 0 auto; border-radius: 24px; border: 1px solid #465ec4; box-shadow: 0 0 36px #365aff42; }
     h1 { margin: 18px 0 8px; font-size: clamp(30px, 6vw, 46px); letter-spacing: -.04em; }
     .sub { margin: 0; color: #aab6d0; font-size: 17px; }
     .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -30,7 +30,7 @@
 <body>
   <main>
     <header>
-      <div class="mark" aria-hidden="true">Q</div>
+      <img class="brand-logo" src="./quantum_logo.png" alt="QuantumLiveCam logo">
       <h1>QuantumLiveCam</h1>
       <p class="sub">Choose your platform and download the latest installer.</p>
     </header>
